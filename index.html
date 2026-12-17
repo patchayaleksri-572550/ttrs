@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>TTRS - Total Tech &amp; Rig Solution</title>
+    <meta
+      name="claude:search"
+      content="เว็บไซต์ร้านอุปกรณ์ไอที TTRS แสดงสินค้าฮาร์ดแวร์ เช่น ซีพียู เมนบอร์ด แรม การ์ดจอ มีตะกร้าสินค้า โค้ดส่วนลดและสินค้าลดราคา การสั่งซื้อ และระบบจัดสเปกคอมที่ตรวจความเข้ากันได้ของชิ้นส่วน ดีไซน์โทนเขียวสไตล์เกมมิ่ง คล้ายร้านขายอุปกรณ์คอมออนไลน์"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <div class="logo">
+          <b>TTRS</b><span>Total Tech &amp; Rig Solution</span
+          ><button class="cartb" id="cart">🛒 ตะกร้า (0)</button>
+        </div>
+        <div class="bar">
+          <button class="menub" id="menub">
+            <i class="burger"></i>หมวดหมู่สินค้า
+          </button>
+          <label class="search"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="M15.5 15.5 21 21" /></svg
+            ><input
+              id="q"
+              type="search"
+              placeholder="ค้นหาสินค้า เช่น RTX, DDR5, Ryzen"
+          /></label>
+          <nav class="nav">
+            <button id="n1" class="on">สินค้า</button
+            ><button id="n2">จัดสเปกคอม</button>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="side"><div class="sidein" id="side"></div></aside>
+      <main class="main">
+        <section id="v1">
+          <div class="hero" id="hero">
+            <h2>ครบทุกอุปกรณ์ สำหรับสายเทคและเกมเมอร์</h2>
+            <p>เลือกซื้อชิ้นส่วนคอม หรือจัดสเปกพร้อมระบบเช็กความเข้ากันให้อัตโนมัติ</p>
+            <button class="cta" id="go">จัดสเปกคอมเลย</button>
+          </div>
+          <div class="promos" id="promos"></div>
+          <div class="ttl">
+            <h2 id="ttl">สินค้าแนะนำ</h2>
+            <span id="cnt"></span>
+          </div>
+          <div class="grid" id="list"></div>
+        </section>
+        <section id="v2" hidden>
+          <div class="cols">
+            <div class="panel">
+              <h2 class="sh">เลือกชิ้นส่วน</h2>
+              <p style="color: var(--mu); margin-top: 0; font-size: 14px">
+                เลือกเคสก่อนได้ ระบบจะตัดตัวเลือกที่ไม่พอดีออกให้อัตโนมัติ (แสดงเป็นสีเทา)
+              </p>
+              <div id="slots"></div>
+            </div>
+            <div class="panel">
+              <h2 class="sh">คำแนะนำและคำเตือน</h2>
+              <div id="adv"></div>
+              <h2 class="sh" style="margin-top: 16px">สเปกที่ได้</h2>
+              <table id="sum"></table>
+              <button
+                class="cta"
+                id="addbuild"
+                style="margin-top: 12px; width: 100%"
+              >
+                เพิ่มชุดที่จัดไว้ลงตะกร้า
+              </button>
+            </div>
+          </div>
+        </section>
+        <p class="note">
+          ข้อมูลสินค้าและราคาเป็นตัวอย่างสำหรับทดสอบระบบ ไม่ใช่ราคาขายจริง
+        </p>
+      </main>
+    </div>
+    <div class="dim" id="dim" hidden></div>
+    <aside class="drawer" id="drawer" hidden>
+      <div class="dh">
+        <h2>🛒 ตะกร้าสินค้า</h2>
+        <button id="dclose" aria-label="ปิด">✕</button>
+      </div>
+      <div id="dbody"></div>
+    </aside>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
