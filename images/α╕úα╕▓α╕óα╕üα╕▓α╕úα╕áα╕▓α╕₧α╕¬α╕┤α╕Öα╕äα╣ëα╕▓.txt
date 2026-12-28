@@ -1,0 +1,72 @@
+รายการภาพสินค้าที่ต้องใช้ (ตั้งชื่อไฟล์ตามรหัสด้านซ้าย นามสกุล .jpg)
+แนะนำ: ภาพสี่เหลี่ยมจัตุรัส ประมาณ 600x600 พิกเซล พื้นขาว ขนาดไม่เกิน 100 KB ต่อภาพ
+
+[ซีพียู]
+c1.jpg  ->  AMD Ryzen 5 9600X
+c2.jpg  ->  AMD Ryzen 7 9700X
+c3.jpg  ->  AMD Ryzen 7 9800X3D
+c4.jpg  ->  AMD Ryzen 9 9900X
+c5.jpg  ->  AMD Ryzen 5 5600
+
+[เมนบอร์ด]
+m1.jpg  ->  ASUS PRIME A620M-K
+m2.jpg  ->  ASUS PRIME B650M-A WIFI II
+m3.jpg  ->  ASUS TUF GAMING B650-PLUS WIFI
+m4.jpg  ->  ASUS TUF GAMING B850-PLUS WIFI
+m5.jpg  ->  ASUS PRIME B550M-A WIFI II
+
+[แรม]
+r1.jpg  ->  Kingston FURY Beast DDR4 16GB (8x2) 3200MHz
+r2.jpg  ->  Kingston FURY Beast DDR5 16GB (8x2) 5600MHz
+r3.jpg  ->  G.Skill Trident Z5 RGB DDR5 32GB (16x2) 6000MHz
+
+[การ์ดจอ]
+g1.jpg  ->  ASUS Dual GeForce RTX 5060 8GB OC
+g2.jpg  ->  ASUS Dual GeForce RTX 5060 Ti 8GB OC
+g3.jpg  ->  ASUS Prime GeForce RTX 5060 Ti 16GB OC
+g4.jpg  ->  ASUS Dual GeForce RTX 5070 12GB OC
+g5.jpg  ->  ASUS TUF Gaming GeForce RTX 5070 Ti 16GB OC
+g6.jpg  ->  ASUS Prime Radeon RX 9070 XT 16GB OC
+
+[ฮาร์ดดิสก์/SSD]
+s1.jpg  ->  Samsung 990 EVO Plus 1TB
+s2.jpg  ->  Samsung 870 EVO 1TB
+s3.jpg  ->  Seagate BarraCuda 2TB
+
+[พาวเวอร์ซัพพลาย]
+p1.jpg  ->  ASUS Prime 650W Gold
+p2.jpg  ->  ASUS TUF Gaming 850W Gold
+
+[ชุดระบายความร้อน]
+k1.jpg  ->  DeepCool AK400
+k2.jpg  ->  ASUS TUF Gaming LC III 240 ARGB
+
+[อุปกรณ์เสริม]
+a1.jpg  ->  ASUS TUF Gaming TF120 ARGB Fan (3 in 1)
+
+[เคส]
+h1.jpg  ->  ASUS Prime AP201 (Micro-ATX)
+h2.jpg  ->  ASUS TUF Gaming GT301
+h3.jpg  ->  ASUS TUF Gaming GT502
+
+[จอ]
+n1.jpg  ->  ASUS VY249HGE
+n2.jpg  ->  ASUS TUF Gaming VG27AQ1A
+n3.jpg  ->  ASUS ProArt PA278QV
+
+[คีย์บอร์ด]
+b1.jpg  ->  ASUS TUF Gaming K3 Gen II
+b2.jpg  ->  ASUS ROG Strix Scope II 96 Wireless
+
+[เมาส์]
+o1.jpg  ->  ASUS TUF Gaming M3 Gen II
+o2.jpg  ->  ASUS ROG Gladius III Wireless AimPoint
+
+[ลำโพงและหูฟัง]
+e1.jpg  ->  ASUS TUF Gaming H3
+
+[เครื่องพิมพ์]
+z1.jpg  ->  Epson EcoTank L3250
+
+[เครื่องสำรองไฟ]
+u1.jpg  ->  APC Easy UPS BV1000I-MS
